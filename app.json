@@ -1,0 +1,5 @@
+{
+  "name": "App",
+  "displayName": "مةرز",
+  "android": {"packageName": "com.insta.app"}
+}
